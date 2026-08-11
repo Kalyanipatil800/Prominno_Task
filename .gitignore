@@ -1,0 +1,19 @@
+## Visual Studio
+.vs/
+*.user
+*.suo
+
+## Build output
+bin/
+obj/
+
+## Local database/user files
+*.mdf
+*.ldf
+
+## Uploaded runtime files
+wwwroot/uploads/brands/*
+
+## OS
+.DS_Store
+Thumbs.db
